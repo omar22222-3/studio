@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>موقع لمشروعك في ٤ أيام</title>
+<meta name="description" content="موقع صغير وسريع لمشروعك: منيو وأسعار وصور ولوكيشن وزرار واتساب. يفتح على أي موبايل. من ٧٥٠ جنيه.">
+<meta property="og:title" content="موقع يخلّي مشروعك يبان أكبر من حجمه">
+<meta property="og:description" content="منيو وأسعار وصور ولوكيشن وزرار واتساب في صفحة واحدة. التسليم من ٤٨ ساعة.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#12110f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#12110f;
+  --ink-soft:#2c2822;
+  --cream:#fbf8f2;
+  --sand:#f1e9da;
+  --line:#e3d9c6;
+  --gold:#b58b4c;
+  --gold-soft:#d8b57e;
+  --muted:#7b7365;
+  --wa:#1f9d55;
+  --r:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--cream);
+  color:var(--ink);
+  font-family:"IBM Plex Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;
+  font-size:17px;
+  line-height:1.85;
+  font-weight:400;
+}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:100%;max-width:820px;margin:0 auto;padding:0 20px}
+.mono{font-family:"IBM Plex Sans Arabic",Tahoma,sans-serif;font-weight:700}
+
+/* ---------- top bar ---------- */
+.topbar{
+  position:sticky;top:0;z-index:20;
+  background:rgba(251,248,242,.88);
+  backdrop-filter:saturate(140%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.topbar-in{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600;letter-spacing:.2px}
+.mark{
+  width:34px;height:34px;border-radius:11px;flex:0 0 auto;
+  background:var(--ink);color:var(--gold-soft);
+  display:grid;place-items:center;font-size:17px;font-weight:700;
+}
+.top-wa{
+  display:inline-flex;align-items:center;gap:7px;
+  background:var(--ink);color:#fff;text-decoration:none;
+  font-size:13.5px;font-weight:600;padding:9px 15px;border-radius:999px;
+}
+.top-wa svg{width:15px;height:15px}
+
+/* ---------- hero ---------- */
+.hero{
+  background:
+    radial-gradient(120% 90% at 88% -10%, rgba(181,139,76,.42) 0%, rgba(181,139,76,0) 58%),
+    radial-gradient(90% 70% at 4% 110%, rgba(181,139,76,.18) 0%, rgba(181,139,76,0) 60%),
+    var(--ink);
+  color:#fdfaf4;
+  padding:52px 0 46px;
+  position:relative;
+  overflow:hidden;
+}
+.hero:after{
+  content:"";position:absolute;inset:auto -12% -42% -12%;height:70%;
+  border-radius:50%;border:1px solid rgba(216,181,126,.22);
+  pointer-events:none;
+}
+.eyebrow{
+  display:inline-block;margin:0 0 20px;padding:5px 13px;
+  border:1px solid rgba(216,181,126,.4);border-radius:999px;
+  color:var(--gold-soft);font-size:12.5px;letter-spacing:.4px;
+}
+.hero h1{
+  margin:0 0 18px;font-size:clamp(30px,7.4vw,52px);line-height:1.22;font-weight:600;letter-spacing:-.4px;
+}
+.hero h1 em{font-style:normal;color:var(--gold-soft)}
+.lede{margin:0;max-width:33em;color:#ded7c9;font-size:clamp(15.5px,4vw,18px);font-weight:300}
+.cta-row{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 16px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  text-decoration:none;font-weight:600;font-size:15.5px;
+  padding:14px 22px;border-radius:999px;border:1px solid transparent;
+  transition:transform .15s ease,opacity .15s ease;
+}
+.btn:active{transform:translateY(1px)}
+.btn svg{width:18px;height:18px}
+.btn-primary{background:var(--gold-soft);color:#1a1408}
+.btn-ghost{border-color:rgba(253,250,244,.3);color:#fdfaf4}
+.hero-note{margin:0;font-size:13.5px;color:#a89f8d;letter-spacing:.2px}
+
+/* ---------- sections ---------- */
+section{padding:46px 0}
+section + section{border-top:1px solid var(--line)}
+.label{
+  display:block;margin:0 0 8px;color:var(--gold);
+  font-size:12.5px;font-weight:600;letter-spacing:1.4px;text-transform:uppercase;
+}
+h2{margin:0 0 14px;font-size:clamp(23px,5.6vw,32px);line-height:1.35;font-weight:600;letter-spacing:-.2px}
+h3{margin:0 0 6px;font-size:19px;font-weight:600}
+p{margin:0 0 14px}
+.muted{color:var(--muted);font-size:15px}
+
+/* sample */
+.sample{
+  display:block;text-decoration:none;margin-top:22px;
+  background:#fff;border:1px solid var(--line);border-radius:var(--r);
+  padding:22px 22px 20px;position:relative;
+  box-shadow:0 1px 0 rgba(18,17,15,.03), 0 18px 34px -30px rgba(18,17,15,.5);
+}
+.sample:hover{border-color:var(--gold-soft)}
+.sample .tag{
+  position:absolute;top:-11px;right:20px;background:var(--gold);
+  color:#fff;font-size:11.5px;font-weight:600;padding:3px 11px;border-radius:999px;
+}
+.sample strong{display:block;font-size:19px;font-weight:600;margin:6px 0 4px}
+.sample .desc{color:var(--muted);font-size:14.5px;display:block}
+.sample .open{display:inline-flex;align-items:center;gap:6px;margin-top:12px;font-weight:600;font-size:14.5px;color:var(--gold)}
+
+/* features */
+.grid{display:grid;gap:2px;margin-top:24px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+@media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+.feat{background:var(--cream);padding:20px}
+.feat svg{width:24px;height:24px;stroke:var(--gold);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.feat b{display:block;margin:10px 0 2px;font-size:16px;font-weight:600}
+.feat span{color:var(--muted);font-size:14.5px;line-height:1.7}
+
+/* services */
+.svc{display:grid;gap:16px;margin-top:24px}
+@media(min-width:700px){.svc{grid-template-columns:1fr 1fr}}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px}
+.card ul{margin:12px 0 0;padding:0;list-style:none}
+.card li{position:relative;padding-right:20px;margin-bottom:8px;font-size:15px;color:var(--ink-soft)}
+.card li:before{content:"";position:absolute;right:2px;top:11px;width:7px;height:7px;border-radius:2px;background:var(--gold-soft);transform:rotate(45deg)}
+
+/* pricing */
+.prices{display:grid;gap:16px;margin-top:24px}
+@media(min-width:760px){.prices{grid-template-columns:1fr 1fr 1fr;align-items:start}}
+.price{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px 22px;position:relative}
+.price .kind{font-size:13px;font-weight:600;color:var(--gold);letter-spacing:.3px}
+.price .amount{display:flex;align-items:baseline;gap:6px;margin:8px 0 2px}
+.price .num{font-size:34px;font-weight:700;letter-spacing:-1px;line-height:1}
+.price .cur{font-size:13.5px;color:var(--muted);font-weight:500}
+.price .time{font-size:13px;color:var(--muted);margin-bottom:14px}
+.price ul{margin:0;padding:0;list-style:none;border-top:1px solid var(--line);padding-top:14px}
+.price li{font-size:14.5px;color:var(--ink-soft);padding-right:18px;position:relative;margin-bottom:7px;line-height:1.65}
+.price li:before{content:"·";position:absolute;right:4px;top:-2px;color:var(--gold);font-weight:700;font-size:20px}
+.price.best{background:var(--ink);border-color:var(--ink);color:#fdfaf4}
+.price.best .kind{color:var(--gold-soft)}
+.price.best .num{color:#fff}
+.price.best .cur,.price.best .time{color:#a89f8d}
+.price.best li{color:#e6dfd2}
+.price.best ul{border-top-color:rgba(255,255,255,.14)}
+.price .badge{
+  position:absolute;top:-11px;left:20px;background:var(--gold-soft);color:#1a1408;
+  font-size:11.5px;font-weight:700;padding:3px 11px;border-radius:999px;
+}
+.pay-note{margin-top:16px;font-size:14px;color:var(--muted)}
+
+/* steps */
+.steps{margin:24px 0 0;padding:0;list-style:none;counter-reset:s}
+.steps li{position:relative;padding:0 58px 22px 0;counter-increment:s}
+.steps li:before{
+  content:counter(s);position:absolute;right:0;top:0;
+  width:38px;height:38px;border-radius:12px;background:var(--sand);color:var(--ink);
+  display:grid;place-items:center;font-weight:700;font-size:16px;
+}
+.steps li:after{content:"";position:absolute;right:19px;top:44px;bottom:6px;width:1px;background:var(--line)}
+.steps li:last-child{padding-bottom:0}
+.steps li:last-child:after{display:none}
+.steps b{display:block;font-size:16.5px;font-weight:600;margin-bottom:2px}
+.steps span{color:var(--muted);font-size:14.8px}
+
+/* faq */
+details{border-bottom:1px solid var(--line);padding:15px 0}
+details:first-of-type{border-top:1px solid var(--line);margin-top:22px}
+summary{cursor:pointer;font-weight:600;font-size:15.5px;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--gold);font-size:22px;font-weight:400;line-height:1}
+details[open] summary:after{content:"–"}
+details p{margin:10px 0 0;color:var(--muted);font-size:15px}
+
+/* closing */
+.closing{background:var(--ink);color:#fdfaf4;padding:56px 0 60px;text-align:center}
+.closing h2{color:#fff}
+.closing p{color:#c9c1b2;max-width:30em;margin:0 auto 26px}
+.closing .btn-primary{padding:16px 30px;font-size:16.5px}
+.closing .phone{display:block;margin-top:18px;color:#a89f8d;font-size:14px;letter-spacing:1px;direction:ltr}
+.foot{padding:22px 0 34px;text-align:center;color:#9a9384;font-size:12.5px}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap topbar-in">
+    <div class="brand"><span class="mark">ع</span> مواقع للمشاريع الصغيرة</div>
+    <a class="top-wa" href="https://wa.me/201286805469?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B4%D9%81%D8%AA+%D8%B5%D9%81%D8%AD%D8%A9+%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9+%D9%88%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B9%D8%B1%D9%81+%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84+%D8%A3%D9%83%D8%AA%D8%B1" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.7-.1a11 11 0 0 1-4.4-2.8 10 10 0 0 1-2-3c-.2-.6-.2-1.2 0-1.6.2-.4.9-1.1 1.2-1.2.3-.1.6-.1.8 0 .2.1.4.5.6.9l.6 1.2c.1.2 0 .4-.1.6l-.4.5c-.2.2-.3.3-.1.6.3.5.8 1.1 1.4 1.6.6.5 1.2.8 1.6.9.3.1.4 0 .6-.2l.6-.6c.2-.2.4-.2.6-.1l1.5.7c.4.2.5.3.5.5 0 .1 0 .6-.1.9Z"/></svg>
+      واتساب
+    </a>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">إسكندرية · وبشتغل أونلاين مع أي مكان في مصر</p>
+    <h1>موقع يخلّي مشروعك <em>يبان أكبر</em> من حجمه.</h1>
+    <p class="lede">منيو وأسعار وصور ولوكيشن وزرار واتساب، كل حاجة في صفحة واحدة سريعة بتفتح على أي موبايل، من غير تطبيق ولا تسجيل.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://wa.me/201286805469?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B4%D9%81%D8%AA+%D8%B5%D9%81%D8%AD%D8%A9+%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9+%D9%88%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B9%D8%B1%D9%81+%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84+%D8%A3%D9%83%D8%AA%D8%B1" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.7-.1a11 11 0 0 1-4.4-2.8 10 10 0 0 1-2-3c-.2-.6-.2-1.2 0-1.6.2-.4.9-1.1 1.2-1.2.3-.1.6-.1.8 0 .2.1.4.5.6.9l.6 1.2c.1.2 0 .4-.1.6l-.4.5c-.2.2-.3.3-.1.6.3.5.8 1.1 1.4 1.6.6.5 1.2.8 1.6.9.3.1.4 0 .6-.2l.6-.6c.2-.2.4-.2.6-.1l1.5.7c.4.2.5.3.5.5 0 .1 0 .6-.1.9Z"/></svg>
+        كلمني على واتساب
+      </a>
+      <a class="btn btn-ghost" href="#sample">شوف نموذج شغل</a>
+    </div>
+    <p class="hero-note">من ٧٥٠ جنيه · التسليم من ٤٨ ساعة</p>
+  </div>
+</header>
+
+<section id="sample">
+  <div class="wrap">
+    <span class="label">نموذج</span>
+    <h2>شوف الشغل بنفسك قبل أي كلام</h2>
+    <p class="muted">دي صفحة مناسبات عملناها: عدّاد، صور، ومكان الفرح على الخريطة. افتحها من موبايلك.</p>
+    <a class="sample" href="https://omar22222-3.github.io/mourin/" target="_blank" rel="noopener">
+      <span class="tag">نموذج شغل</span>
+      <strong>صفحة عيد ميلاد</strong>
+      <span class="desc">صفحة واحدة بتفتح على أي موبايل · عدّاد · صور · لوكيشن</span>
+      <span class="open">افتح النموذج ←</span>
+    </a>
+  </div>
+</section>
+
+<section id="what">
+  <div class="wrap">
+    <span class="label">اللي بتاخده</span>
+    <h2>كل حاجة العميل بيدور عليها، في مكان واحد</h2>
+    <div class="grid">
+      <div class="feat">
+        <svg viewBox="0 0 24 24"><path d="M4 5h16M4 12h16M4 19h10"/></svg>
+        <b>منيو وأسعار مرتبة</b>
+        <span>وتقدر تعدّلها في أي وقت من غير ما تحتاج حد.</span>
+      </div>
+      <div class="feat">
+        <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M4 17l5-4 3.5 3 3-2.5L20 17"/></svg>
+        <b>صور شغلك</b>
+        <span>الصور بتظهر بشكل يفتح النفس، مش مبعثرة على فيسبوك.</span>
+      </div>
+      <div class="feat">
+        <svg viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+        <b>لوكيشن على الخريطة</b>
+        <span>العميل يدوس ويوصلك من غير ما يسأل فين المكان.</span>
+      </div>
+      <div class="feat">
+        <svg viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l1.9-5.4A8.5 8.5 0 1 1 21 11.5Z"/></svg>
+        <b>زرار واتساب واتصال</b>
+        <span>العميل يكلمك بضغطة واحدة، من غير ما يدور على رقمك.</span>
+      </div>
+      <div class="feat">
+        <svg viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>
+        <b>يفتح على أي موبايل</b>
+        <span>آيفون أو أندرويد، من غير تطبيق ولا تحميل.</span>
+      </div>
+      <div class="feat">
+        <svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6.1.8-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6L3.3 9.4l6.1-.8L12 3Z"/></svg>
+        <b>شكل مخصص لمشروعك</b>
+        <span>ألوان وأسلوب على مقاس مشروعك، مش قالب جاهز لاحظه حد قبلك.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <span class="label">الخدمات</span>
+    <h2>حاجتين بس، وبعملهم صح</h2>
+    <div class="svc">
+      <div class="card">
+        <h3>موقع مشروعك</h3>
+        <p class="muted">كافيه، مطعم، جيم، حلاق، عيادة، مخبز، أو أي مشروع صغير.</p>
+        <ul>
+          <li>صفحة كاملة باسم مشروعك</li>
+          <li>المنيو والأسعار</li>
+          <li>معرض صور</li>
+          <li>اللوكيشن والخريطة ومواعيد العمل</li>
+          <li>زرار واتساب واتصال مباشر</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>صفحة مناسبات</h3>
+        <p class="muted">فرح، خطوبة، عيد ميلاد، أو أي مناسبة بتحب تشاركها.</p>
+        <ul>
+          <li>عدّاد للفرح أو المناسبة</li>
+          <li>صور العروسين أو صاحب المناسبة</li>
+          <li>مكان الفرح على الخريطة</li>
+          <li>زرار تأكيد الحضور</li>
+          <li>لينك واحد تبعته لكل المدعوين</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="prices">
+  <div class="wrap">
+    <span class="label">الأسعار</span>
+    <h2>أسعار واضحة من الأول</h2>
+    <p class="muted">بالجنيه المصري. بتشوف الشغل قبل ما تدفع.</p>
+    <div class="prices">
+      <div class="price">
+        <span class="kind">صفحة مناسبات</span>
+        <div class="amount"><span class="num">٧٥٠</span><span class="cur">جنيه</span></div>
+        <div class="time">جاهزة في ٤٨ ساعة</div>
+        <ul>
+          <li>صفحة كاملة بالصور</li>
+          <li>عدّاد للمناسبة</li>
+          <li>لوكيشن على الخريطة</li>
+          <li>زرار تأكيد الحضور</li>
+          <li>لينك تبعته لكل المدعوين</li>
+        </ul>
+      </div>
+      <div class="price best">
+        <span class="badge">الأكثر طلباً</span>
+        <span class="kind">موقع مشروع</span>
+        <div class="amount"><span class="num">١٧٥٠</span><span class="cur">جنيه</span></div>
+        <div class="time">جاهز في ٤ أيام</div>
+        <ul>
+          <li>صفحة كاملة بالمنيو والأسعار</li>
+          <li>معرض صور</li>
+          <li>خريطة ومواعيد العمل</li>
+          <li>زرار واتساب واتصال</li>
+          <li>تعديلين مجاناً</li>
+        </ul>
+      </div>
+      <div class="price">
+        <span class="kind">الاثنين مع بعض</span>
+        <div class="amount"><span class="num">٢٤٠٠</span><span class="cur">جنيه</span></div>
+        <div class="time">جاهز في ٥ أيام</div>
+        <ul>
+          <li>موقع المشروع كامل</li>
+          <li>صفحة مناسبة معاه</li>
+          <li>٣ تعديلات في أول شهر</li>
+          <li>أولوية في الشغل</li>
+        </ul>
+      </div>
+    </div>
+    <p class="pay-note">الدفع فودافون كاش أو إنستاباي. مفيش أي مبلغ قبل ما تشوف اللينك.</p>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <span class="label">بيشتغل إزاي</span>
+    <h2>ثلاث خطوات وخلاص</h2>
+    <ol class="steps">
+      <li>
+        <b>تبعتلي التفاصيل</b>
+        <span>الاسم، المنيو أو الأسعار، الصور، واللوكيشن — كله على واتساب.</span>
+      </li>
+      <li>
+        <b>أبعتهولك تشوفه</b>
+        <span>بتوصلك لينك الصفحة جاهز، تفتحه من موبايلك وتقول رأيك.</span>
+      </li>
+      <li>
+        <b>تعديلات لحد ما يعجبك</b>
+        <span>أظبط اللي انت عايزه، وبعدها اللينك يبقى بتاعك وتقدر تبعته لأي حد.</span>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <span class="label">أسئلة</span>
+    <h2>قبل ما تسأل</h2>
+    <details><summary>بتاخد فلوس قبل ما أشوف؟</summary><p>لأ. بتشوف اللينك الأول، ولو عجبك تدفع.</p></details>
+    <details><summary>بيشتغل على الآيفون؟</summary><p>أي موبايل وأي متصفح. مفيش تطبيق تتحمله ومفيش تسجيل.</p></details>
+    <details><summary>أقدر أعدّل الأسعار بعدين؟</summary><p>آه. التعديلات البسيطة بتتعمل في نفس اليوم.</p></details>
+    <details><summary>الصور مين بيجيبه؟</summary><p>تبعتلي صور مشروعك، ولو مش موجودة بنرتبها معاك.</p></details>
+  </div>
+</section>
+
+<div class="closing">
+  <div class="wrap">
+    <h2>مشروعك مستني حد يشوفه</h2>
+    <p>ابعتلي رسالة على واتساب، وقولّي نوع مشروعك. هبعتلك اللينك الأول قبل أي دفع.</p>
+    <a class="btn btn-primary" href="https://wa.me/201286805469?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B4%D9%81%D8%AA+%D8%B5%D9%81%D8%AD%D8%A9+%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9+%D9%88%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B9%D8%B1%D9%81+%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84+%D8%A3%D9%83%D8%AA%D8%B1" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.7-.1a11 11 0 0 1-4.4-2.8 10 10 0 0 1-2-3c-.2-.6-.2-1.2 0-1.6.2-.4.9-1.1 1.2-1.2.3-.1.6-.1.8 0 .2.1.4.5.6.9l.6 1.2c.1.2 0 .4-.1.6l-.4.5c-.2.2-.3.3-.1.6.3.5.8 1.1 1.4 1.6.6.5 1.2.8 1.6.9.3.1.4 0 .6-.2l.6-.6c.2-.2.4-.2.6-.1l1.5.7c.4.2.5.3.5.5 0 .1 0 .6-.1.9Z"/></svg>
+      كلمني على واتساب
+    </a>
+    <span class="phone">01286805469</span>
+  </div>
+</div>
+
+<div class="foot">الأسعار بالجنيه المصري · آخر تحديث ديسمبر ٢٠٢٦</div>
+
+</body>
+</html>
